@@ -2,10 +2,10 @@
 
 **A small, fast home screen (launcher) for Android TV, written in plain Java with no Gradle and no AndroidX.**
 
-![Android TV](https://img.shields.io/badge/Android%20TV-111827?style=flat-square&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android%20TV-18181b?style=flat-square&logo=android&logoColor=d4d4d8)
+![Java](https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=d4d4d8)
 ![No Gradle](https://img.shields.io/badge/build-no%20Gradle-555?style=flat-square)
-![No API keys](https://img.shields.io/badge/API%20keys-none-111827?style=flat-square)
+![No API keys](https://img.shields.io/badge/API%20keys-none-18181b?style=flat-square)
 
 ## Screenshots
 
